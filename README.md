@@ -29,5 +29,5 @@
 * Unverified physical sensor calibration records and missing machine/inspector identifiers for flagged inspection rows (such as R03) in Week 7.
 
 ## First Trial Plan (Orison Keep)
-- [First Trial Plan (Editable HTML)](Final/First Trial Plan.html)
+- [First Trial Plan (Editable HTML)](Final/First%20Trial%20Plan.html)
 - [First Trial Plan (PDF)](Final/First%20Trial%20Plan.pdf)
