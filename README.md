@@ -27,3 +27,7 @@
 * Unverified root causes of clinical approval delays during appointment processing in Week 5.
 * Misconfigured routing table entries in D2 for bridge reports (Report CJ-603) in Week 6.
 * Unverified physical sensor calibration records and missing machine/inspector identifiers for flagged inspection rows (such as R03) in Week 7.
+
+## First Trial Plan (Orison Keep)
+- [First Trial Plan (Editable HTML)](Final/First Trial Plan.html)
+- [First Trial Plan (PDF)](Final/First%20Trial%20Plan.pdf)
