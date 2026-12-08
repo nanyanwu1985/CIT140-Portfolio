@@ -1,14 +1,3 @@
-# Safeguards and Acceptance Testing
-
-- [Exact Week 9 baseline](PASTE_IMMUTABLE_GITHUB_FILE_OR_COMMIT_URL)
-- [Client PDF](Week10-11/Artifact/Anyanwu_Nzubechi_CIT140_Design_Review.pdf)
-- [Editable packet](Week10-11/Artifact/Anyanwu_Nzubechi_CIT140_Design_Review_2.html)
-- [Marked design or addendum](Week10-11/Artifact/Anyanwu_Nzubechi_CIT140_Week10-11_Marked_Design_2.pdf)
-- [Mission Receipt](Week10-11/Receipt/Week10-11_Mission_Receipt.pdf)
-
-The packet contains Part A, Part B, four review results and change/retain evidence.
-This is a design-level review, not client approval or a deployed service.
-
 ## Week 9 — Proposed archive service design
 
 - [Client design PDF](Week09/Artifact/Anyanwu_Nzubechi_CIT140_Week09_Design.pdf)
