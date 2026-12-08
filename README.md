@@ -28,6 +28,17 @@
 * Misconfigured routing table entries in D2 for bridge reports (Report CJ-603) in Week 6.
 * Unverified physical sensor calibration records and missing machine/inspector identifiers for flagged inspection rows (such as R03) in Week 7.
 
+# Safeguards and Acceptance Testing
+
+- [Exact Week 9 baseline](Week09/Artifact/Anyanwu_Nzubechi_CIT140_Week09_Design.html)
+- [Client PDF](Anyanwu_Nzubechi_CIT140_Design_Review.pdf)
+- [Editable packet](Week10-11/Artifact/Anyanwu_Nzubechi_CIT140_Week10-11_Marked_Design.html)
+- [Marked design or addendum](Week10-11/Artifact/Anyanwu_Nzubechi_CIT140_Week10-11_Marked_Design.pdf)
+- [Mission Receipt](Week10-11/Receipt/Week10-11_Mission_Receipt.pdf)
+
+The packet contains Part A, Part B, four review results and change/retain evidence.
+This is a design-level review, not client approval or a deployed service.
+
 ## First Trial Plan (Orison Keep)
 - [First Trial Plan (Editable HTML)](Final/First%20Trial%20Plan.html)
 - [First Trial Plan (PDF)](Final/First%20Trial%20Plan.pdf)
