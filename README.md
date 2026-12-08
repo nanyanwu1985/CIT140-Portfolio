@@ -31,8 +31,8 @@
 # Safeguards and Acceptance Testing
 
 - [Exact Week 9 baseline](Week09/Artifact/Anyanwu_Nzubechi_CIT140_Week09_Design.html)
-- [Client PDF](Anyanwu_Nzubechi_CIT140_Design_Review.pdf)
-- [Editable packet](Week10-11/Artifact/Anyanwu_Nzubechi_CIT140_Week10-11_Marked_Design.html)
+- [Client PDF]((Week10-11/Artifact/Anyanwu_Nzubechi_CIT140_Design_Review.pdf))
+- [Editable packet](Week10-11/Artifact/Anyanwu_Nzubechi_CIT140_Design_Review.html)
 - [Marked design or addendum](Week10-11/Artifact/Anyanwu_Nzubechi_CIT140_Week10-11_Marked_Design.pdf)
 - [Mission Receipt](Week10-11/Receipt/Week10-11_Mission_Receipt.pdf)
 
