@@ -43,13 +43,10 @@ This is a design-level review, not client approval or a deployed service.
 - [First Trial Plan (Editable HTML)](Final/First%20Trial%20Plan.html)
 - [First Trial Plan (PDF)](Final/First%20Trial%20Plan.pdf)
 
-## Final Client Handoff Package (`Final/`)
-
-| Deliverable | File / Link |
-| :--- | :--- |
-| **Client Report (PDF)** | [`Final/Anyanwu_Nzubechi_CIT140_Final_Report.pdf`](Final/Anyanwu_Nzubechi_CIT140_Final_Report.pdf) |
-| **Client Report (Editable)** | [`Final/CIT140-Edited-Sheet.html`](Final/CIT140-Edited-Sheet.html) |
-| **Five-Slide Briefing (PDF)** | [`Final/Anyanwu_Nzubechi_CIT140_Final_Slides.pdf`](Final/Anyanwu_Nzubechi_CIT140_Final_Slides.pdf) |
-| **Recorded Briefing ** | [Watch Online (Google Drive)](https://drive.google.com/file/d/1tm5UaI1zFPkXfRTwv9dxD-QUEqFWaTOV/view?usp=drive_link) \| [Download RAW](Final/Anyanwu_Nzubechi_CIT140_Final_Slides.mp4) |
-| **Briefing Transcript** | [`Final/Anyanwu_Nzubechi_CIT140_Final_Transcript.md`](Final/Anyanwu_Nzubechi_CIT140_Final_Transcript.md) |
-| **Online Final Receipt** | [`Final/[CIT140-Final-Receipt.pdf]`](Final/[CIT140-Final-Receipt.pdf]) |
+## Final Client Handoff Package
+- [Client Report (PDF)](Final/Anyanwu_Nzubechi_CIT140_Final_Report.pdf)
+- [Client Report (Editable HTML)](Final/CIT140-Edited-Sheet.html)
+- [Five-Slide Briefing (PDF)](Final/Anyanwu_Nzubechi_CIT140_Final_Slides.pdf)
+- [Recorded Briefing — Watch Online (Google Drive)](https://drive.google.com/file/d/1tm5UaI1zFPkXfRTwv9dxD-QUEqFWaTOV/view?usp=drive_link) | [Download MP4](Final/Anyanwu_Nzubechi_CIT140_Final_Slides.mp4)
+- [Briefing Transcript](Final/Anyanwu_Nzubechi_CIT140_Final_Transcript.md)
+- [Online Final Receipt](Final/Reciept/CIT140-Final-Receipt.pdf)
