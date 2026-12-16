@@ -50,6 +50,6 @@ This is a design-level review, not client approval or a deployed service.
 | **Client Report (PDF)** | [`Final/Anyanwu_Nzubechi_CIT140_Final_Report.pdf`](Final/Anyanwu_Nzubechi_CIT140_Final_Report.pdf) |
 | **Client Report (Editable)** | [`Final/CIT140-Edited-Sheet.html`](Final/CIT140-Edited-Sheet.html) |
 | **Five-Slide Briefing (PDF)** | [`Final/Anyanwu_Nzubechi_CIT140_Final_Slides.pdf`](Final/Anyanwu_Nzubechi_CIT140_Final_Slides.pdf) |
-| **Recorded Briefing (3–5 min)** | [Watch Recorded Presentation]([Paste your tested video link or Final/ path here]) |
+| **Recorded Briefing** [Watch Online (Google Drive)]([https://drive.google.com/file/d/1tm5UaI1zFPkXfRTwv9dxD-QUEqFWaTOV/view?usp=drive_link]) \| [Final/Anyanwu_Nzubechi_CIT140_Final_Slides.mp4](Final/[Anyanwu_Nzubechi_CIT140_Final_Slides].mp4) |
 | **Briefing Transcript** | [`Final/Anyanwu_Nzubechi_CIT140_Final_Transcript.md`](Final/Anyanwu_Nzubechi_CIT140_Final_Transcript.md) |
 | **Online Final Receipt** | [`Final/[Your_Actual_Receipt_Filename]`](Final/[Your_Actual_Receipt_Filename]) |
