@@ -47,6 +47,12 @@ This is a design-level review, not client approval or a deployed service.
 - [Client Report (PDF)](Final/Anyanwu_Nzubechi_CIT140_Final%20client%20portfolio.pdf)
 - [Client Report (Editable HTML)](Final/Anyanwu_Nzubechi_CIT140_Final%20client%20portfolio.html)
 - [Five-Slide Briefing (PDF)](Final/Anyanwu_Nzubechi_CIT140_Final_Slides.pdf)
-- [Recorded Briefing]-[Watch Online (Google Drive)](https://drive.google.com/file/d/1tm5UaI1zFPkXfRTwv9dxD-QUEqFWaTOV/view?usp=drive_link) | [Download MP4](Final/Anyanwu_Nzubechi_CIT140_Final_Slides.mp4)
+- Recorded Briefing: [Watch Online (Google Drive)](https://drive.google.com/file/d/1tm5UaI1zFPkXfRTwv9dxD-QUEqFWaTOV/view?usp=drive_link) | [Download MP4](Final/Anyanwu_Nzubechi_CIT140_Final_Slides.mp4)
 - [Briefing Transcript](Final/Anyanwu_Nzubechi_CIT140_Final_Transcript.md)
 - [Online Final Receipt](Final/Reciept/CIT140-Final-Receipt.pdf)
+
+## Career Note
+- **Target Role:** [IIBA Business Analyst Intern](https://careercenter.iiba.org/job/business-analyst-intern/87104054/)
+- **Relevant Skills:** Requirements analysis, workflow and process modeling, and data validation
+- **Supporting Work:** [Week 10–11 Marked Design](Week10-11/Artifact/Anyanwu_Nzubechi_CIT140_Week10-11_Marked_Design.html) and [Week 7 Data-Quality Report](Week07/artifact/Anyanwu_Nzubechi_CIT140_Week07.pdf)
+- **Next Skill to Build:** SQL querying and structured data testing
